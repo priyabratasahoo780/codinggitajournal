@@ -1,1 +1,1 @@
-# codinggitajournal
+# MY codingGita learning journey
